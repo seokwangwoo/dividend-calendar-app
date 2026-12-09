@@ -49,7 +49,7 @@
 
 입력 예: `skill-authoring Skill을 사용해서 기존 요구사항 분석 Skill을 리뷰해줘. 분석 누락 및 과잉 분석 방지 관점에서 개선점을 제안하고, 아직 파일을 수정하지 마.`
 
-- [작성 규칙](.github/skills/skill-authoring/references/authoring-rules.md) 및 [리뷰 체크리스트](.github/skills/skill-authoring/references/review-criteria.md)
+- [작성 규칙 및 간결한 문체 기준](.github/skills/skill-authoring/references/authoring-rules.md)과 [리뷰 체크리스트](.github/skills/skill-authoring/references/review-criteria.md)
 - [절차형 템플릿](.github/skills/skill-authoring/assets/procedural-template.md), [지식형 템플릿](.github/skills/skill-authoring/assets/knowledge-template.md), [평가 템플릿](.github/skills/skill-authoring/assets/evaluation-template.md)
 - [작성 사례](.github/skills/skill-authoring/examples/authoring-example.md)
 - [형식 검증 도구](.github/skills/skill-authoring/scripts/validate-skill.py): Python 3.8+ 및 별도로 설치된 공식 `skills-ref` 필요. 설치·네트워크 접근은 자동으로 하지 않습니다. 형식 검증 외에 참조 및 실제 Copilot 동작 검증이 필요합니다.
