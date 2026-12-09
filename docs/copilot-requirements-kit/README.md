@@ -26,6 +26,8 @@
 | [.github/skills/operation-mode/SKILL.md](.github/skills/operation-mode/SKILL.md), [.github/skills/communication/SKILL.md](.github/skills/communication/SKILL.md), [.github/skills/error-recovery/SKILL.md](.github/skills/error-recovery/SKILL.md) | 도메인 지식 접근 |
 | [.github/skills/requirements-review/SKILL.md](.github/skills/requirements-review/SKILL.md) | 누락·과잉 설계 검증 |
 | [.github/skills/domain-discovery/SKILL.md](.github/skills/domain-discovery/SKILL.md) | 도메인 지식 구축 및 갱신 |
+| [.github/skills/skill-authoring/SKILL.md](.github/skills/skill-authoring/SKILL.md) | Skill 신규 작성·수정·리뷰 및 평가 |
+| [Skill 작성 규칙](.github/skills/skill-authoring/references/authoring-rules.md) | 작성 표준, 분할 기준, 점진적 로딩, 검증 |
 | [docs/domain/](docs/domain/) | 가상 도메인 모델 및 출처 관리 |
 | [templates/](templates/) | 리뷰용 산출물 형식 |
 | [examples/communication-recovery.md](examples/communication-recovery.md) | 개략 요구사항 분석 예시 |
@@ -40,3 +42,22 @@
 - 실제 사내 정보는 포함하지 않았습니다. 예제는 가상이며 Copilot 앱의 실제 동작 및 회사 정책은 별도 검증이 필요합니다.
 
 참고: [GitHub Copilot customization](https://docs.github.com/en/copilot/concepts/customizations), [VS Code Agent Skills](https://code.visualstudio.com/docs/agent-customization/agent-skills).
+
+## Skill 작성 및 유지보수
+
+새 Skill을 작성하거나 기존 Skill을 개선할 때 `skill-authoring`을 사용합니다.
+
+입력 예: `skill-authoring Skill을 사용해서 기존 요구사항 분석 Skill을 리뷰해줘. 분석 누락 및 과잉 분석 방지 관점에서 개선점을 제안하고, 아직 파일을 수정하지 마.`
+
+- [작성 규칙](.github/skills/skill-authoring/references/authoring-rules.md) 및 [리뷰 체크리스트](.github/skills/skill-authoring/references/review-criteria.md)
+- [절차형 템플릿](.github/skills/skill-authoring/assets/procedural-template.md), [지식형 템플릿](.github/skills/skill-authoring/assets/knowledge-template.md), [평가 템플릿](.github/skills/skill-authoring/assets/evaluation-template.md)
+- [작성 사례](.github/skills/skill-authoring/examples/authoring-example.md)
+- [형식 검증 도구](.github/skills/skill-authoring/scripts/validate-skill.py): Python 3.8+ 및 별도로 설치된 공식 `skills-ref` 필요. 설치·네트워크 접근은 자동으로 하지 않습니다. 형식 검증 외에 참조 및 실제 Copilot 동작 검증이 필요합니다.
+
+실행 예(이 키트의 루트에서):
+
+```bash
+python3 .github/skills/skill-authoring/scripts/validate-skill.py .github/skills/requirements-analysis
+```
+
+공식 형식: [Agent Skills Specification](https://agentskills.io/specification).
